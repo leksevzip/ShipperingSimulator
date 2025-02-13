@@ -1,0 +1,2 @@
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Release\net8.0\publish\win-x64\ShipperingSimulator.pdb
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Release\net8.0\publish\win-x64\ShipperingSimulator.exe

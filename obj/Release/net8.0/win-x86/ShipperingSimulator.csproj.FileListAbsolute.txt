@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Release\net8.0\win-x86\ShipperingSimulator.exe
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Release\net8.0\win-x86\ShipperingSimulator.deps.json
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Release\net8.0\win-x86\ShipperingSimulator.runtimeconfig.json
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Release\net8.0\win-x86\ShipperingSimulator.dll
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Release\net8.0\win-x86\ShipperingSimulator.pdb
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ShipperingSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ShipperingSimulator.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ShipperingSimulator.AssemblyInfo.cs
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ShipperingSimulator.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ShipperingSimulator.dll
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\refint\ShipperingSimulator.dll
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ShipperingSimulator.pdb
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ShipperingSimulator.genruntimeconfig.cache
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Release\net8.0\win-x86\ref\ShipperingSimulator.dll

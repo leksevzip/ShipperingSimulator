@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Debug\net8.0\ShipperingSimulator.exe
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Debug\net8.0\ShipperingSimulator.deps.json
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Debug\net8.0\ShipperingSimulator.runtimeconfig.json
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Debug\net8.0\ShipperingSimulator.dll
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\bin\Debug\net8.0\ShipperingSimulator.pdb
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ShipperingSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ShipperingSimulator.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ShipperingSimulator.AssemblyInfo.cs
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ShipperingSimulator.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ShipperingSimulator.dll
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\refint\ShipperingSimulator.dll
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ShipperingSimulator.pdb
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ShipperingSimulator.genruntimeconfig.cache
+C:\Users\user\Desktop\leksev software labs\ShipperingSimulator\ShipperingSimulator\obj\Debug\net8.0\ref\ShipperingSimulator.dll

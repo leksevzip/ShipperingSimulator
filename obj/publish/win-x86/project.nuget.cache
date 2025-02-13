@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "s1wcxrjXxs8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\Desktop\\leksev software labs\\ShipperingSimulator\\ShipperingSimulator\\ShipperingSimulator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.13\\microsoft.net.illink.tasks.8.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
